@@ -1,204 +1,75 @@
-# Hi, I’m Aneesh Hiremath
+# Aneesh Hiremath
 
-### Healthcare & Pharma Product Commercialization and Growth Leader
+**Product & Commercialization Leader | Healthcare, Pharma, Genomics and AI**
 
-I am a healthcare technology, product and commercialization leader with 17+ years of experience across digital health, pharmaceuticals, SaaS, genomics, healthcare AI, enterprise platforms and consulting.
+17+ years taking healthcare and pharma technology from concept to revenue: product definition, platform launch, partnerships and go-to-market across North America, Europe and Asia. I also build working prototypes, which lets me test product ideas quickly and work closely with engineering teams.
 
-My work sits at the intersection of:
+**Open to:** Product, platform and commercialization roles in healthcare and pharma (MNCs and startups) | Bengaluru or remote | Immediate joiner | Valid US B1/B2 visa
 
-- Product strategy and commercialization
-- Digital health and clinical platforms
-- Genomics and precision medicine
-- Healthcare AI and analytics
-- Strategic partnerships and ecosystem development
-- Go-to-market strategy and market expansion
-- Cloud, SaaS and interoperable healthcare systems
-
-I combine an early-career foundation in enterprise software development with experience leading products, platforms, partnerships and revenue growth across healthcare, pharmaceutical and technology markets.
-
----
-
-## Professional Focus
-
-I am particularly interested in opportunities involving:
-
-- Digital health product and platform leadership
-- Healthcare AI product commercialization
-- Genomics and precision medicine platforms
-- Healthcare interoperability and FHIR
-- New product incubation and market development
-- Product-market validation and proof-of-concept programs
-- Strategic partnerships and ecosystem-led growth
-- Enterprise SaaS and cloud platforms
-- Global healthcare product launches
+[LinkedIn](https://www.linkedin.com/in/aneeshhiremath/) | [Email](mailto:aneesh.hiremath@gmail.com)
 
 ---
 
 ## Selected Impact
 
-- Built commercialization initiatives supporting a **$7.5M qualified healthcare opportunity pipeline**
-- Established **18 strategic partnerships** and supported **8 proof-of-concept engagements**
-- Delivered digital health and technology programs across **21 countries**
-- Supported the launch and scale-up of **AI-enabled genomics and preventive health offerings**
-- Helped onboard **52+ oncologists** to a cloud-native oncology EMR proof of concept
-- Delivered a **36% revenue uplift** while leading sales, marketing, legal and commercial transformation at an AdTech startup
-- Grew two consulting programs from **$500K to $2.1M**
-- Managed commercialization and lifecycle strategy for a **$20M product portfolio**
+- **Zero to 500 samples and $200K topline in 14 months:** bootstrapped a consumer and corporate whole genome sequencing offering in India with a **35%+ referral rate** (Karkinos Healthcare)
+- **2M+ individuals covered:** scaled early cancer detection modules into population screening programs (Karkinos Healthcare)
+- **2 enterprise digital health platforms launched:** Medznat.ru 2.0 and Medenrich.com, taken from concept to deployment, with digital engagement across **21 countries** (Dr. Reddy's Laboratories)
+- **$7.5M commercial pipeline:** converted into **18 strategic partnerships and 8 proof-of-concept engagements** with providers, payers and technology partners
+- **$3.5M global pharma account:** managed and retained an AI services client relationship through major organizational change
+- **$600K in direct sales as first sales leader:** exceeded target by **150%** and opened the company's largest revenue stream (YOptima)
+- **$500K to $2.1M:** grew two flagship consulting programs for pharma clients including Novartis, Abbott, AbbVie and UCB (Cognizant)
 
 ---
 
-## What I’m Building
+## What I Bring
 
-### FHIR Clinical Application
-
-A working healthcare application demonstrating how FHIR can support patient and practitioner workflows through a modern web interface.
-
-**Current capabilities include:**
-
-- Patient search and registration
-- Patient clinical summaries
-- Conditions and medication records
-- Vital-sign observations
-- Practitioner availability
-- Appointment creation
-- Encounter tracking
-- Pharmacogenomics views
-- User authentication and administration
-- Cloud deployment
-
-**Technology stack:**
-
-`TypeScript` `React` `Bun` `HL7 FHIR` `MySQL` `Docker` `Google Cloud Run`
-
-[View the FHIR application repository](https://github.com/aneeshksh/FHIRPatientApp)
+- **Buyer-side perspective:** I have been the pharma buyer of regulated digital platforms, so I know how these decisions get made from the inside.
+- **Commercial ownership:** pipeline, partnerships, pricing and revenue, not only roadmaps.
+- **Hands-on technical depth:** an engineering foundation at Oracle and Mindtree, now applied to healthcare prototypes on FHIR, cloud and workflow automation.
 
 ---
 
-## Current Technical Interests
+## Builder Proof
 
-I use technical prototyping to evaluate product ideas, understand architecture decisions and collaborate more effectively with engineering teams.
+### [FHIR Practitioner App](https://github.com/aneeshksh/FHIRPatientApp)
+A practitioner-facing clinical app that runs patients, encounters and scheduling directly on HL7 FHIR resources, deployed on Google Cloud Run. The repo documents the product decisions behind it, not only the code.
 
-My current areas of exploration include:
+`TypeScript` `Bun` `HL7 FHIR` `MySQL` `Docker` `Google Cloud Run`
 
-- HL7 FHIR and healthcare interoperability
-- AI agents and tool-calling workflows
-- Retrieval-augmented generation
-- Healthcare AI evaluation and guardrails
-- Genomics and pharmacogenomics workflows
-- Cloud-native healthcare applications
-- Workflow automation
-- Human approval in clinical AI systems
-- Healthcare data platforms
-- Secure deployment of digital health applications
+
+<!-- EDIT: Add a card here once the WGS patient journey write-up (Sheets + n8n, six phases) is published as a sanitized repo. -->
 
 ---
 
-## Experience Snapshot
+## Career
 
-### Karkinos Healthcare
-
-**Product Owner – Digital Health and Genomics Platforms**
-
-Leading product strategy, commercialization and digital transformation initiatives across genomics, preventive health and healthcare technology programs.
-
-My work includes:
-
-- Product and platform strategy
-- Genomics and preventive health offerings
-- Healthcare workflow automation
-- Customer engagement platforms
-- Product performance and pipeline analytics
-- Strategic healthcare partnerships
-- Proof-of-concept programs
-- Collaboration across clinical, engineering, business and commercial teams
-
-### Oncofix
-
-**Co-Founder and Head of Strategy and Product**
-
-Co-developed a lightweight, cloud-native oncology platform focused on patient-centric clinical workflows, access and standardized oncology care.
-
-### Dr. Reddy’s Laboratories
-
-**Associate Director – Digital Analytics and Platforms**
-
-Led the launch and international rollout of digital health platforms serving healthcare professionals across multiple geographies.
-
-Responsibilities included:
-
-- Product roadmap ownership
-- Platform architecture and vendor management
-- Regulatory and legal coordination
-- Multi-country deployment
-- Digital engagement strategy
-- Business continuity and technology migration
-
-### YOptima
-
-**Leader – Sales, Marketing and Legal**
-
-Led commercial transformation, revenue growth, strategic partnerships and business model evolution for a programmatic advertising technology company.
-
-### Cognizant
-
-**Manager – Business Development, Consulting and Program Management**
-
-Worked across pharmaceutical analytics, digital transformation, product commercialization, consulting and global delivery.
-
-Clients and ecosystems included Novartis, Abbott, AbbVie, UCB and Google.
-
-### Oracle
-
-**Senior Member Technical Staff – Server Technologies**
-
-Developed enterprise budgeting, forecasting and encumbrance applications within the Oracle Business Intelligence Applications suite.
-
-### MindTree
-
-**Senior Software Engineer**
-
-Developed data warehousing and business intelligence solutions for airline, media and publishing clients.
+| Period | Role | Company |
+|---|---|---|
+| Dec 2022 - Sep 2026 | Product Owner, Consumer Genomics & Platforms | Karkinos Healthcare |
+| Apr 2022 - Nov 2022 | Head of Product | Oncofix |
+| Jul 2020 - Apr 2022 | Associate Director, Digital Analytics & Platforms | Dr. Reddy's Laboratories |
+| Sep 2018 - Jul 2020 | Leader, Sales, Marketing and Legal | YOptima |
+| May 2014 - May 2018 | Manager, Business Development, Consulting & Program Management | Cognizant |
+| Jan 2010 - Apr 2013 | Senior Member Technical Staff | Oracle |
+| Oct 2007 - Dec 2009 | Senior Software Engineer | Mindtree |
 
 ---
 
-## Technical Foundation
+## Toolkit
 
-My technical background includes:
+**Product and commercial:** product lifecycle management, GTM strategy, pricing, partnerships, pre-sales, POC programs
 
-- Enterprise software development
-- Digital health platforms
-- SaaS products
-- Cloud architecture
-- AWS
-- SQL
-- Data and analytics platforms
-- Healthcare AI and ML products
-- HL7 FHIR
-- Workflow automation
-- Product prototyping
-- Data warehousing and business intelligence
+**Healthcare and compliance:** HL7 FHIR, multimodal healthcare data, HIPAA, GDPR, DPDP
 
-I do not use GitHub only as a coding activity tracker. I use it to demonstrate how I translate healthcare and business problems into working product prototypes, architectures and implementation approaches.
+**Technical:** AWS, Google Cloud Run, SQL, TypeScript, n8n workflow automation, business intelligence
 
 ---
 
-## Certifications
+## Credentials
 
-- AWS Certified Solutions Architect – Associate
-- Certified Scrum Product Owner
-
----
-
-## Education
-
-- MBA in Strategy and Information Technology, Indian School of Business
-- Bachelor of Engineering, University of Mumbai
-
----
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/aneeshhiremath/)
-- [GitHub](https://github.com/aneeshksh)
-
-I am interested in healthcare product leadership, platform commercialization, healthcare AI, genomics, strategic partnerships and new venture opportunities.
+- Post Graduate Programme in Management, Indian School of Business, Hyderabad (2014)
+- Bachelor of Engineering in Electronics, University of Mumbai (2007)
+- AWS Certified AI Practitioner | AWS Certified Solutions Architect, Associate
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- Certified Scrum Product Owner (CSPO), Scrum Alliance
